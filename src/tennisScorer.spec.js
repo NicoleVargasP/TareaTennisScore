@@ -69,4 +69,37 @@ describe("TennisScorer", () => {
     scorer.player1Scores();
     expect(scorer.showScore()).toEqual("40 - 30");
   });
+       it("El Jugador 1 marca 3 puntos y jugador 2 en 3", () => {
+    const scorer = new TennisScorer();
+    scorer.player2Scores();
+    scorer.player2Scores();
+     scorer.player2Scores();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    expect(scorer.showScore()).toEqual("Deuce");
+     });
+          it("El Jugador 1 marca 4 puntos y jugador 2 en 3", () => {
+    const scorer = new TennisScorer();
+    scorer.player2Scores();
+    scorer.player2Scores();
+     scorer.player2Scores();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    scorer.player1Scores();
+      scorer.player1Scores();
+    expect(scorer.showScore()).toEqual("Advantage player 1");
+     });
+             it("El Jugador 1 marca 5 puntos y jugador 2 en 3", () => {
+    const scorer = new TennisScorer();
+    scorer.player2Scores();
+    scorer.player2Scores();
+     scorer.player2Scores();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    expect(scorer.showScore()).toEqual("Game for Player 1");
+     });
 });

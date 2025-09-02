@@ -18,6 +18,15 @@ class TennisScorer {
      else if (this.player1Points === 3 && this.player2Points === 2){
       return "40 - 30";
     }
+       else if (this.player1Points === 3 && this.player2Points === 3){
+      return "Deuce";
+    }
+       else if (this.player1Points === 4 && this.player2Points === 3){
+      return "Advantage player 1";
+    }
+       else if (this.player1Points === 5 && this.player2Points === 3){
+      return "Game for Player 1";
+    }
     else if (this.player1Points === 2) {
       return "30 - Love";
     } else if (this.player1Points === 3) {
