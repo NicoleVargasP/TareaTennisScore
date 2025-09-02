@@ -114,12 +114,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "761f9bc302b7437f5c0cd0b3252d612115a3ed52",
     "author": "Nicole Vargas",
     "commit": {
       "date": "2025-09-02T04:44:48.000Z",
       "message": "feat: jugador 1 marca 4 puntos y jugador 2 en 0",
-      "url": "https://github.com/israelantezana/TDDTennis-20252/commit/HEAD"
+      "url": "https://github.com/israelantezana/TDDTennis-20252/commit/761f9bc302b7437f5c0cd0b3252d612115a3ed52"
     },
     "stats": {
       "total": 11,
@@ -129,6 +129,25 @@
     },
     "coverage": 100,
     "test_count": 7,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Nicole Vargas",
+    "commit": {
+      "date": "2025-09-02T05:08:26.000Z",
+      "message": "feat: Jugador 1 y jugador 2 marcan 1 punto 15-15",
+      "url": "https://github.com/NicoleVargasP/TareaTennisScore/commit/HEAD"
+    },
+    "stats": {
+      "total": 25,
+      "additions": 23,
+      "deletions": 2,
+      "date": "2025-09-02"
+    },
+    "coverage": 100,
+    "test_count": 8,
     "failed_tests": 0,
     "conclusion": "success"
   }
