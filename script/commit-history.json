@@ -171,12 +171,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "81512f517f4e2fe4165d20616dd000470b091f36",
     "author": "Nicole Vargas",
     "commit": {
       "date": "2025-09-02T05:24:31.000Z",
       "message": "feat: jugador 1 y 2 marcan 2 puntos 30-30",
-      "url": "https://github.com/NicoleVargasP/TareaTennisScore/commit/HEAD"
+      "url": "https://github.com/NicoleVargasP/TareaTennisScore/commit/81512f517f4e2fe4165d20616dd000470b091f36"
     },
     "stats": {
       "total": 11,
@@ -186,6 +186,25 @@
     },
     "coverage": 100,
     "test_count": 10,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Nicole Vargas",
+    "commit": {
+      "date": "2025-09-02T05:29:00.000Z",
+      "message": "feat: jugador 1 marca 3 y jugador 2 marca 2 40-30",
+      "url": "https://github.com/NicoleVargasP/TareaTennisScore/commit/HEAD"
+    },
+    "stats": {
+      "total": 12,
+      "additions": 12,
+      "deletions": 0,
+      "date": "2025-09-02"
+    },
+    "coverage": 100,
+    "test_count": 11,
     "failed_tests": 0,
     "conclusion": "success"
   }
