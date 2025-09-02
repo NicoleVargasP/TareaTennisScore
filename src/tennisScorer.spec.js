@@ -45,4 +45,11 @@ describe("TennisScorer", () => {
     scorer.player1Scores();
     expect(scorer.showScore()).toEqual("15 - 15");
   });
+    it("El Jugador 1 marca 2 puntos y jugador 2 en 1", () => {
+    const scorer = new TennisScorer();
+    scorer.player2Scores();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    expect(scorer.showScore()).toEqual("30 - 15");
+  });
 });
