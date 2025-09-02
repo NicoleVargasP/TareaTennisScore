@@ -10,6 +10,9 @@ class TennisScorer {
     } else if (this.player1Points === 3) {
       return "40 - Love";
     }
+    else if (this.player1Points === 4) {
+      return "Game - Love";
+    }
     return "Love - Love";
   }
   player1Scores() {
